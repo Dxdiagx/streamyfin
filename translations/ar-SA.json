@@ -122,10 +122,10 @@
       "disable": "تعطيل العرض الدوّار"
     },
     "intro": {
-      "welcome_to_streamyfin": "مرحبًا بك في Streamyfin",
+      "welcome_to_EWRIX": "مرحبًا بك في EWRIX",
       "a_free_and_open_source_client_for_jellyfin": "عميل مجاني ومفتوح المصدر لـJellyfin.",
       "features_title": "المزايا",
-      "features_description": "يحتوي Streamyfin على مجموعة من المزايا ويعمل مع برامج أخرى. ستجدها في قائمة الإعدادات:",
+      "features_description": "يحتوي EWRIX على مجموعة من المزايا ويعمل مع برامج أخرى. ستجدها في قائمة الإعدادات:",
       "seerr_feature_description": "اتصل بخادم Seerr الخاص بك واطلب الأفلام مباشرةً من التطبيق.",
       "downloads_feature_title": "التنزيلات",
       "downloads_feature_description": "نزل الأفلام والمسلسلات التلفزيونية لمشاهدتها في وضع عدم الاتصال. استخدم إما الطريقة الافتراضية أو قم بتثبيت الخادم المحسن لتنزيل الملفات في الخلفية.",
@@ -135,8 +135,8 @@
       "done_button": "تم",
       "go_to_settings_button": "الذهاب إلى الإعدادات",
       "read_more": "اقرأ المزيد",
-      "crash_reports_title": "ساعد في تحسين Streamyfin",
-      "crash_reports_description": "يرسل Streamyfin تقارير مجهولة الهوية عن الأعطال والأخطاء إلى المطوّرين. لا تتضمن هذه التقارير أي بيانات حساب أو عناوين خوادم. يمكنك إيقاف ذلك هنا أو في أي وقت من الإعدادات."
+      "crash_reports_title": "ساعد في تحسين EWRIX",
+      "crash_reports_description": "يرسل EWRIX تقارير مجهولة الهوية عن الأعطال والأخطاء إلى المطوّرين. لا تتضمن هذه التقارير أي بيانات حساب أو عناوين خوادم. يمكنك إيقاف ذلك هنا أو في أي وقت من الإعدادات."
     },
     "settings": {
       "settings_title": "الإعدادات",
@@ -446,7 +446,7 @@
         "opensubtitles_enabled": "البحث في OpenSubtitles",
         "opensubtitles_enabled_hint": "السماح لهذا الجهاز بالبحث في OpenSubtitles مباشرةً عندما لا يتوفر لدى خادم Jellyfin مزوّد ترجمات. عند التعطيل، تبقى عمليات البحث عن الترجمات على الخادم ولا يُمسّ مفتاح API المحفوظ.",
         "crash_reports": "تقارير الأعطال",
-        "crash_reports_hint": "إرسال تقارير مجهولة الهوية عن الأعطال والأخطاء إلى مطوّري Streamyfin عبر Sentry. لا تحتوي التقارير على أي بيانات حساب، وتُزال عناوين الخوادم ورموز الوصول قبل إرسال أي شيء.",
+        "crash_reports_hint": "إرسال تقارير مجهولة الهوية عن الأعطال والأخطاء إلى مطوّري EWRIX عبر Sentry. لا تحتوي التقارير على أي بيانات حساب، وتُزال عناوين الخوادم ورموز الوصول قبل إرسال أي شيء.",
         "seerr": {
           "server_url": "رابط الخادم",
           "server_url_hint": "مثال: http(s)://your-host.url\n(أضف المنفذ إذا لزم الأمر)",
@@ -587,7 +587,7 @@
           "paused": "تم إيقاف الإشعارات مؤقتًا لمدة 8 ساعات",
           "muted": "تم إيقاف إشعارات هذا المسلسل"
         },
-        "unsupported": "إضافة Streamyfin على خادمك لا توفّر اختيارات الإشعارات بعد.",
+        "unsupported": "إضافة EWRIX على خادمك لا توفّر اختيارات الإشعارات بعد.",
         "load_failed": "تعذّر تحميل اختيارات الإشعارات.",
         "try_again": "حاول مرة أخرى",
         "events": {
@@ -639,7 +639,7 @@
           "until": "حتى {{when}}"
         },
         "blocked": {
-          "title": "الإشعارات متوقفة لتطبيق Streamyfin",
+          "title": "الإشعارات متوقفة لتطبيق EWRIX",
           "body": "هاتفك يحظرها، مهما اخترت أدناه.",
           "open": "فتح الإعدادات"
         },
@@ -890,7 +890,7 @@
     "still_watching": "هل ما زلت تشاهد؟",
     "error": "خطأ",
     "failed_to_get_stream_url": "فشل في الحصول على رابط البث",
-    "unsupported_item_type": "لا يستطيع Streamyfin تشغيل هذا النوع من العناصر",
+    "unsupported_item_type": "لا يستطيع EWRIX تشغيل هذا النوع من العناصر",
     "an_error_occurred_while_playing_the_video": "حدث خطأ أثناء تشغيل الفيديو. تحقق من السجلات في الإعدادات.",
     "client_error": "خطأ في المشغّل",
     "could_not_create_stream_for_chromecast": "تعذر إنشاء بث لـChromecast",
@@ -1361,7 +1361,7 @@
     "pairing_tv_connecting": "التلفاز يتصل بحسابك",
     "error_title": "فشل التفويض",
     "error_invalid_qr": "رمز QR غير صالح. امسح رمز الاقتران الظاهر على التلفاز.",
-    "error_old_tv": "يعمل هذا التلفاز بإصدار أقدم من Streamyfin. حدّثه ثم حاول مرة أخرى.",
+    "error_old_tv": "يعمل هذا التلفاز بإصدار أقدم من EWRIX. حدّثه ثم حاول مرة أخرى.",
     "error_code_not_waiting": "هذا الرمز ليس قيد الانتظار على {{server}}. تأكد من أن التلفاز يستخدم الخادم نفسه الذي يستخدمه هذا الهاتف، ثم ابدأ الدخول السريع من جديد على التلفاز.",
     "error_quick_connect_disabled": "الدخول السريع متوقف على {{server}}. يمكن للمسؤول تشغيله من لوحة تحكم الخادم.",
     "error_other_server": "هذا التلفاز يتصل بخادم آخر هو {{server}}. سجّل الدخول إلى ذلك الخادم في هذا التطبيق، ثم امسح الرمز مرة أخرى.",
@@ -1374,10 +1374,10 @@
   "pairing": {
     "pair_with_phone": "الاقتران بالهاتف",
     "pair_with_phone_title": "تسجيل الدخول على التلفاز",
-    "scan_quick_connect": "امسح رمز QR باستخدام تطبيق Streamyfin أو كاميرا هاتفك.",
+    "scan_quick_connect": "امسح رمز QR باستخدام تطبيق EWRIX أو كاميرا هاتفك.",
     "code_expired": "انتهت صلاحية هذا الرمز.",
     "get_new_code": "الحصول على رمز جديد",
-    "scan_with_app": "امسح رمز QR باستخدام تطبيق Streamyfin على هاتفك.",
+    "scan_with_app": "امسح رمز QR باستخدام تطبيق EWRIX على هاتفك.",
     "account_that_approves": "الحساب الذي يوافق على الرمز",
     "logging_in": "جارٍ تسجيل الدخول...",
     "logging_in_description": "جارٍ الاتصال بخادمك"
