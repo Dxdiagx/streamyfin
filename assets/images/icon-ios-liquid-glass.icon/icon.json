@@ -20,8 +20,8 @@
           ],
           "glass": true,
           "hidden": false,
-          "image-name": "streamyfin_logo_layer1.svg",
-          "name": "streamyfin_logo_layer1"
+          "image-name": "ewrix_logo_layer1.svg",
+          "name": "ewrix_logo_layer1"
         }
       ],
       "opacity": 1,
@@ -58,8 +58,8 @@
             }
           ],
           "hidden": false,
-          "image-name": "streamyfin_logo_layer2.svg",
-          "name": "streamyfin_logo_layer2",
+          "image-name": "ewrix_logo_layer2.svg",
+          "name": "ewrix_logo_layer2",
           "opacity": 1,
           "position": {
             "scale": 1,
@@ -110,8 +110,8 @@
           ],
           "glass": true,
           "hidden": false,
-          "image-name": "streamyfin_logo_layer3.svg",
-          "name": "streamyfin_logo_layer3",
+          "image-name": "ewrix_logo_layer3.svg",
+          "name": "ewrix_logo_layer3",
           "opacity": 0.9
         }
       ],
@@ -146,8 +146,8 @@
               "value": true
             }
           ],
-          "image-name": "streamyfin_logo_layer4.svg",
-          "name": "streamyfin_logo_layer4",
+          "image-name": "ewrix_logo_layer4.svg",
+          "name": "ewrix_logo_layer4",
           "opacity-specializations": [
             {
               "value": 1
