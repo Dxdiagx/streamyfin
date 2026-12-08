@@ -10,7 +10,7 @@
     "username_required": "Kullanıcı adı gereklidir",
     "error_title": "Hata",
     "login_title": "Giriş yap",
-    "login_to_title": "E giriş yap",
+    "login_to_title": "Şu sunucuya giriş yap",
     "select_user": "Giriş yapmak için bir kullanıcı seçin",
     "add_user_to_login": "Giriş için kullanıcı ekleyin",
     "add_user": "Kullanıcı Ekle",
