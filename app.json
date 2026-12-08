@@ -1,20 +1,25 @@
 {
   "expo": {
     "name": "EWRIX",
-    "slug": "streamyfin",
+    "slug": "ewrix",
     "version": "0.56.0",
     "orientation": "default",
     "icon": "./assets/images/icon.png",
-    "scheme": "streamyfin",
+    "scheme": "ewrix",
     "userInterfaceStyle": "dark",
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "deploymentTarget": "16.4",
       "requireFullScreen": true,
       "infoPlist": {
         "NSCameraUsageDescription": "The app needs access to your camera to scan barcodes.",
         "NSMicrophoneUsageDescription": "The app needs access to your microphone.",
-        "UIBackgroundModes": ["audio", "fetch"],
+        "UIBackgroundModes": [
+          "audio",
+          "fetch"
+        ],
         "NSLocalNetworkUsageDescription": "The app needs access to your local network to connect to your Jellyfin server.",
         "NSLocationWhenInUseUsageDescription": "Streamyfin uses your location to detect your home WiFi network for automatic local server switching.",
         "NSAppTransportSecurity": {
@@ -34,7 +39,7 @@
       "entitlements": {
         "com.apple.developer.networking.wifi-info": true
       },
-      "bundleIdentifier": "com.fredrikburmester.streamyfin",
+      "bundleIdentifier": "com.ewrix.app",
       "icon": "./assets/images/icon-ios-liquid-glass.icon",
       "appleTeamId": "MWD5K362T8"
     },
@@ -44,14 +49,16 @@
         "monochromeImage": "./assets/images/icon-android-themed.png",
         "backgroundColor": "#2E2E2E"
       },
-      "package": "com.fredrikburmester.streamyfin",
+      "package": "com.ewrix.app",
       "permissions": [
         "android.permission.FOREGROUND_SERVICE",
         "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
         "android.permission.WRITE_SETTINGS",
         "android.permission.ACCESS_FINE_LOCATION"
       ],
-      "blockedPermissions": ["android.permission.ACTIVITY_RECOGNITION"],
+      "blockedPermissions": [
+        "android.permission.ACTIVITY_RECOGNITION"
+      ],
       "googleServicesFile": "./google-services.json"
     },
     "plugins": [
@@ -113,10 +120,18 @@
         {
           "ios": {
             "useFrameworks": "static",
-            "forceStaticLinking": ["ExpoUI", "GlassEffectView", "HeroCarousel"]
+            "forceStaticLinking": [
+              "ExpoUI",
+              "GlassEffectView",
+              "HeroCarousel"
+            ]
           },
           "android": {
-            "buildArchs": ["arm64-v8a", "x86_64", "armeabi-v7a"],
+            "buildArchs": [
+              "arm64-v8a",
+              "x86_64",
+              "armeabi-v7a"
+            ],
             "targetSdkVersion": 36,
             "minSdkVersion": 26,
             "enableMinifyInReleaseBuilds": true,
@@ -166,16 +181,36 @@
         }
       ],
       "expo-web-browser",
-      ["./plugins/with-runtime-framework-headers.ts"],
-      ["./plugins/withChangeNativeAndroidTextToWhite.ts"],
-      ["./plugins/withAndroidAlertColors.ts"],
-      ["./plugins/withAndroidPictureInPicture.ts"],
-      ["./plugins/withTrustLocalCerts.ts"],
-      ["./plugins/withGradleProperties.ts"],
-      ["./plugins/withTVOSAppIcon.ts"],
-      ["./plugins/withTVOSTopShelf.ts"],
-      ["./plugins/withDownloadLiveActivity.ts"],
-      ["./plugins/withTVXcodeEnv.ts"],
+      [
+        "./plugins/with-runtime-framework-headers.ts"
+      ],
+      [
+        "./plugins/withChangeNativeAndroidTextToWhite.ts"
+      ],
+      [
+        "./plugins/withAndroidAlertColors.ts"
+      ],
+      [
+        "./plugins/withAndroidPictureInPicture.ts"
+      ],
+      [
+        "./plugins/withTrustLocalCerts.ts"
+      ],
+      [
+        "./plugins/withGradleProperties.ts"
+      ],
+      [
+        "./plugins/withTVOSAppIcon.ts"
+      ],
+      [
+        "./plugins/withTVOSTopShelf.ts"
+      ],
+      [
+        "./plugins/withDownloadLiveActivity.ts"
+      ],
+      [
+        "./plugins/withTVXcodeEnv.ts"
+      ],
       [
         "./plugins/withGitPod.ts",
         {
@@ -191,16 +226,10 @@
       "router": {
         "origin": false
       },
-      "eas": {
-        "projectId": "e79219d1-797f-4fbe-9fa1-cfd360690a68"
-      }
+      "eas": {}
     },
-    "owner": "streamyfin",
     "runtimeVersion": {
       "policy": "appVersion"
-    },
-    "updates": {
-      "url": "https://u.expo.dev/e79219d1-797f-4fbe-9fa1-cfd360690a68"
     }
   }
 }
