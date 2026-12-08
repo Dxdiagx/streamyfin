@@ -122,10 +122,10 @@
       "disable": "Desactiva hero"
     },
     "intro": {
-      "welcome_to_streamyfin": "Benvingut a Streamyfin",
+      "welcome_to_EWRIX": "Benvingut a EWRIX",
       "a_free_and_open_source_client_for_jellyfin": "Un client gratuït i de codi obert per a Jellyfin.",
       "features_title": "Funcionalitats",
-      "features_description": "Streamyfin té moltes funcionalitats i funciona amb altre programari. Les trobareu al menú de configuració:",
+      "features_description": "EWRIX té moltes funcionalitats i funciona amb altre programari. Les trobareu al menú de configuració:",
       "seerr_feature_description": "Connecta't a la teva instància de Seerr i sol·licita pel·lícules directament des de l'aplicació.",
       "downloads_feature_title": "Descàrregues",
       "downloads_feature_description": "Descarregueu pel·lícules i sèries per veure-les sense connexió. Utilitzeu el mètode per defecte o instal·leu el servidor optimitzat per descarregar fitxers en segon pla.",
@@ -135,8 +135,8 @@
       "done_button": "Fet",
       "go_to_settings_button": "Ves a la configuració",
       "read_more": "Mostra més",
-      "crash_reports_title": "Ajuda a millorar Streamyfin",
-      "crash_reports_description": "Streamyfin envia informes anònims de fallades i errors als desenvolupadors. No s'hi inclouen dades del compte ni adreces de servidors. Pots desactivar-ho aquí o en qualsevol moment a la configuració."
+      "crash_reports_title": "Ajuda a millorar EWRIX",
+      "crash_reports_description": "EWRIX envia informes anònims de fallades i errors als desenvolupadors. No s'hi inclouen dades del compte ni adreces de servidors. Pots desactivar-ho aquí o en qualsevol moment a la configuració."
     },
     "settings": {
       "settings_title": "Configuració",
@@ -446,7 +446,7 @@
         "opensubtitles_enabled": "Cerca a OpenSubtitles",
         "opensubtitles_enabled_hint": "Permet que aquest dispositiu cerqui directament a OpenSubtitles quan el teu servidor Jellyfin no té cap proveïdor de subtítols. Si ho desactives, les cerques de subtítols es mantenen al servidor i la clau API desada no es toca.",
         "crash_reports": "Informes de fallades",
-        "crash_reports_hint": "Envia informes anònims de fallades i errors als desenvolupadors de Streamyfin mitjançant Sentry. Els informes no contenen dades del compte; les adreces dels servidors i els testimonis s'eliminen abans d'enviar res.",
+        "crash_reports_hint": "Envia informes anònims de fallades i errors als desenvolupadors de EWRIX mitjançant Sentry. Els informes no contenen dades del compte; les adreces dels servidors i els testimonis s'eliminen abans d'enviar res.",
         "seerr": {
           "server_url": "URL del servidor",
           "server_url_hint": "Exemple: http(s)://el-teu-domini.url\n(afegeix el port si cal)",
@@ -587,7 +587,7 @@
           "paused": "Notificacions en pausa durant 8 hores",
           "muted": "Notificacions desactivades per a aquesta sèrie"
         },
-        "unsupported": "El connector Streamyfin del teu servidor encara no ofereix preferències de notificacions.",
+        "unsupported": "El connector EWRIX del teu servidor encara no ofereix preferències de notificacions.",
         "load_failed": "No s'han pogut carregar les teves preferències de notificacions.",
         "try_again": "Torna-ho a provar",
         "events": {
@@ -639,7 +639,7 @@
           "until": "Fins a {{when}}"
         },
         "blocked": {
-          "title": "Les notificacions estan desactivades per a Streamyfin",
+          "title": "Les notificacions estan desactivades per a EWRIX",
           "body": "El teu telèfon les bloqueja, triïs el que triïs a sota.",
           "open": "Obre la configuració"
         },
@@ -890,7 +890,7 @@
     "still_watching": "Encara hi ets?",
     "error": "Error",
     "failed_to_get_stream_url": "No s'ha pogut obtenir l'URL del flux",
-    "unsupported_item_type": "Streamyfin no pot reproduir aquest tipus d'element",
+    "unsupported_item_type": "EWRIX no pot reproduir aquest tipus d'element",
     "an_error_occurred_while_playing_the_video": "S'ha produït un error en reproduir el vídeo. Consulteu els registres a la configuració.",
     "client_error": "Error del client",
     "could_not_create_stream_for_chromecast": "No s'ha pogut crear un flux per a Chromecast",
@@ -1361,7 +1361,7 @@
     "pairing_tv_connecting": "El televisor s'està connectant al teu compte",
     "error_title": "Ha fallat l'autorització",
     "error_invalid_qr": "Codi QR no vàlid. Escaneja el codi de vinculació del televisor.",
-    "error_old_tv": "Aquest televisor fa servir una versió antiga de Streamyfin. Actualitza-la i torna-ho a provar.",
+    "error_old_tv": "Aquest televisor fa servir una versió antiga de EWRIX. Actualitza-la i torna-ho a provar.",
     "error_code_not_waiting": "Aquest codi no està en espera a {{server}}. Comprova que el televisor fa servir el mateix servidor que aquest telèfon i torna a iniciar la connexió ràpida al televisor.",
     "error_quick_connect_disabled": "La connexió ràpida està desactivada a {{server}}. Un administrador la pot activar al tauler del servidor.",
     "error_other_server": "Aquest televisor s'està connectant a un altre servidor, {{server}}. Inicia la sessió en aquest servidor en aquesta aplicació i torna a escanejar.",
@@ -1374,10 +1374,10 @@
   "pairing": {
     "pair_with_phone": "Vincula amb el telèfon",
     "pair_with_phone_title": "Inicia la sessió a la TV",
-    "scan_quick_connect": "Escaneja el codi QR amb l'aplicació Streamyfin o la càmera del teu telèfon.",
+    "scan_quick_connect": "Escaneja el codi QR amb l'aplicació EWRIX o la càmera del teu telèfon.",
     "code_expired": "Aquest codi ha caducat.",
     "get_new_code": "Obtén un codi nou",
-    "scan_with_app": "Escaneja el codi QR amb l'aplicació Streamyfin del teu telèfon.",
+    "scan_with_app": "Escaneja el codi QR amb l'aplicació EWRIX del teu telèfon.",
     "account_that_approves": "El compte que aprova el codi",
     "logging_in": "S'està iniciant la sessió...",
     "logging_in_description": "S'està connectant al teu servidor"
