@@ -81,6 +81,12 @@ export const IntroSheet = forwardRef<IntroSheetRef>((_, ref) => {
       >
         <View className={Platform.isTV ? "py-5 space-y-4" : "py-4 space-y-6"}>
           <View>
+            <Image
+              source={require("@/assets/branding/ewrix-wordmark.svg")}
+              contentFit='contain'
+              style={{ width: 190, height: 58, alignSelf: "center", marginBottom: 10 }}
+              accessibilityLabel='EWRIX'
+            />
             <Text className='text-3xl font-bold text-center mb-2'>
               {t("home.intro.welcome_to_streamyfin")}
             </Text>
