@@ -122,10 +122,10 @@
       "disable": "Vypnout hlavní karusel"
     },
     "intro": {
-      "welcome_to_streamyfin": "Vítejte v Streamyfin",
+      "welcome_to_EWRIX": "Vítejte v EWRIX",
       "a_free_and_open_source_client_for_jellyfin": "Volný a Open-Source klient pro Jellyfin.",
       "features_title": "Vlastnosti",
-      "features_description": "Streamyfin má spoustu funkcí a spolupracuje s dalším softwarem. Najdete je v nabídce nastavení:",
+      "features_description": "EWRIX má spoustu funkcí a spolupracuje s dalším softwarem. Najdete je v nabídce nastavení:",
       "seerr_feature_description": "Připojte se ke své instanci Seerr a žádejte o filmy přímo v aplikaci.",
       "downloads_feature_title": "Stahování",
       "downloads_feature_description": "Stáhněte si filmy a tv-show pro zobrazení v režimu offline. Použijte buď výchozí metodu nebo nainstalujte optimalizovaný server ke stažení souborů na pozadí.",
@@ -135,8 +135,8 @@
       "done_button": "Hotovo",
       "go_to_settings_button": "Přejít do nastavení",
       "read_more": "Číst více",
-      "crash_reports_title": "Pomozte vylepšit Streamyfin",
-      "crash_reports_description": "Streamyfin odesílá vývojářům anonymní hlášení o pádech a chybách. Neobsahují žádné údaje o účtu ani adresy serverů. Můžete to vypnout zde nebo kdykoli v nastavení."
+      "crash_reports_title": "Pomozte vylepšit EWRIX",
+      "crash_reports_description": "EWRIX odesílá vývojářům anonymní hlášení o pádech a chybách. Neobsahují žádné údaje o účtu ani adresy serverů. Můžete to vypnout zde nebo kdykoli v nastavení."
     },
     "settings": {
       "settings_title": "Nastavení",
@@ -446,7 +446,7 @@
         "opensubtitles_enabled": "Hledat na OpenSubtitles",
         "opensubtitles_enabled_hint": "Umožní tomuto zařízení hledat titulky přímo na OpenSubtitles, když váš server Jellyfin nemá žádného poskytovatele titulků. Po vypnutí zůstane vyhledávání titulků na serveru a uložený API klíč zůstane nedotčen.",
         "crash_reports": "Hlášení o pádech",
-        "crash_reports_hint": "Odesílá anonymní hlášení o pádech a chybách vývojářům Streamyfin prostřednictvím Sentry. Hlášení neobsahují žádné údaje o účtu; adresy serverů a tokeny se před odesláním odstraní.",
+        "crash_reports_hint": "Odesílá anonymní hlášení o pádech a chybách vývojářům EWRIX prostřednictvím Sentry. Hlášení neobsahují žádné údaje o účtu; adresy serverů a tokeny se před odesláním odstraní.",
         "seerr": {
           "server_url": "URL serveru",
           "server_url_hint": "Příklad: http(s)://your-host.url\n(v případě potřeby přidejte port)",
@@ -587,7 +587,7 @@
           "paused": "Oznámení pozastavena na 8 hodin",
           "muted": "Oznámení pro tento seriál vypnuta"
         },
-        "unsupported": "Plugin Streamyfin na vašem serveru zatím nenabízí volby oznámení.",
+        "unsupported": "Plugin EWRIX na vašem serveru zatím nenabízí volby oznámení.",
         "load_failed": "Vaše volby oznámení se nepodařilo načíst.",
         "try_again": "Zkusit znovu",
         "events": {
@@ -639,7 +639,7 @@
           "until": "Do {{when}}"
         },
         "blocked": {
-          "title": "Oznámení jsou pro Streamyfin vypnutá",
+          "title": "Oznámení jsou pro EWRIX vypnutá",
           "body": "Váš telefon je blokuje, ať níže zvolíte cokoli.",
           "open": "Otevřít nastavení"
         },
@@ -890,7 +890,7 @@
     "still_watching": "Ještě se díváte?",
     "error": "Chyba",
     "failed_to_get_stream_url": "Nepodařilo se získat URL streamu",
-    "unsupported_item_type": "Streamyfin neumí přehrát tento typ položky",
+    "unsupported_item_type": "EWRIX neumí přehrát tento typ položky",
     "an_error_occurred_while_playing_the_video": "Při přehrávání videa došlo k chybě. Zkontrolujte logy v nastavení.",
     "client_error": "Chyba klienta",
     "could_not_create_stream_for_chromecast": "Nelze vytvořit stream pro Chromecast",
@@ -1361,7 +1361,7 @@
     "pairing_tv_connecting": "Televize se připojuje k vašemu účtu",
     "error_title": "Autorizace selhala",
     "error_invalid_qr": "Neplatný QR kód. Naskenujte párovací kód z televize.",
-    "error_old_tv": "Tato televize používá starší verzi Streamyfinu. Aktualizujte ji a zkuste to znovu.",
+    "error_old_tv": "Tato televize používá starší verzi EWRIXu. Aktualizujte ji a zkuste to znovu.",
     "error_code_not_waiting": "Tento kód na {{server}} nečeká. Ověřte, že televize používá stejný server jako tento telefon, a pak na televizi znovu spusťte rychlé připojení.",
     "error_quick_connect_disabled": "Rychlé připojení je na {{server}} vypnuté. Správce ho může zapnout v ovládacím panelu serveru.",
     "error_other_server": "Tato televize se připojuje k jinému serveru, {{server}}. Přihlaste se k tomuto serveru v této aplikaci a pak naskenujte kód znovu.",
@@ -1374,10 +1374,10 @@
   "pairing": {
     "pair_with_phone": "Spárovat s telefonem",
     "pair_with_phone_title": "Přihlášení na televizi",
-    "scan_quick_connect": "Naskenujte QR kód aplikací Streamyfin nebo fotoaparátem telefonu.",
+    "scan_quick_connect": "Naskenujte QR kód aplikací EWRIX nebo fotoaparátem telefonu.",
     "code_expired": "Platnost tohoto kódu vypršela.",
     "get_new_code": "Získat nový kód",
-    "scan_with_app": "Naskenujte QR kód aplikací Streamyfin v telefonu.",
+    "scan_with_app": "Naskenujte QR kód aplikací EWRIX v telefonu.",
     "account_that_approves": "Účet, který kód schválí",
     "logging_in": "Přihlašování...",
     "logging_in_description": "Připojování k vašemu serveru"
