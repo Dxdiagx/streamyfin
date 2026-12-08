@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
+  <title id="title">EWRIX</title>
+  <desc id="desc">EWRIX streaming client wordmark with a violet geometric E symbol.</desc>
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="220" rx="30" fill="#101014"/>
+  <g transform="translate(46 42)">
+    <path d="M0 0h112v30H34v22h67v28H34v22h78v30H0z" fill="url(#violet)"/>
+    <path d="M0 0h34v132H0z" fill="#EDE9FE" opacity=".96"/>
+  </g>
+  <text x="190" y="132" fill="#F5F3FF" font-family="Inter,Arial,sans-serif" font-size="94" font-weight="800" letter-spacing="8">EWRIX</text>
+  <text x="196" y="172" fill="#A1A1AA" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="5">YOUR CINEMA. YOUR CLOUD.</text>
+</svg>
