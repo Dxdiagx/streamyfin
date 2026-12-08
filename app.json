@@ -2,7 +2,7 @@
   "expo": {
     "name": "EWRIX",
     "slug": "ewrix",
-    "version": "0.56.0",
+    "version": "1.0.0",
     "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "ewrix",
