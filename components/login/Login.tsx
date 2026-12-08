@@ -554,14 +554,15 @@ export const Login: React.FC = () => {
             <View className='flex flex-col gap-y-2 px-4 w-full -mt-36'>
               <Image
                 style={{
-                  width: 100,
-                  height: 100,
-                  marginLeft: -23,
-                  marginBottom: -20,
+                  width: 220,
+                  height: 68,
+                  alignSelf: "flex-start",
+                  marginBottom: 8,
                 }}
-                source={require("@/assets/images/icon-ios-plain.png")}
+                contentFit='contain'
+                source={require("@/assets/branding/ewrix-wordmark.svg")}
+                accessibilityLabel='EWRIX'
               />
-              <Text className='text-3xl font-bold'>Streamyfin</Text>
               <Text className='text-neutral-500'>
                 {t("server.enter_url_to_jellyfin_server")}
               </Text>
