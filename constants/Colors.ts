@@ -1,15 +1,15 @@
 import type { SeerrStatusTone } from "@/utils/seerr/statusBadge";
 
 export const Colors = {
-  primary: "#9334E9",
-  primaryRGB: "rgb(147 51 234)",
-  primaryLightRGB: "rgb(192 132 252)",
+  primary: "#8B5CF6",
+  primaryRGB: "rgb(139 92 246)",
+  primaryLightRGB: "rgb(196 181 253)",
   text: "#ECEDEE",
   background: "#151718",
   tint: "#fff",
   icon: "#9BA1A6",
   tabIconDefault: "#9BA1A6",
-  tabIconSelected: "#9333ea",
+  tabIconSelected: "#8B5CF6",
   // The LIVE badge of a Live TV program, on the cards and in the TV guide.
   live: "#EF4444",
 };
