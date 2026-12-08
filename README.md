@@ -4,6 +4,10 @@
 
 **Your cinema. Your cloud.**
 
+The editable vector brand masters are in `assets/branding/`:
+- `ewrix-wordmark.svg` — horizontal wordmark for documentation and in-app brand placements.
+- `ewrix-app-icon.svg` — square app-icon master artwork. Native PNG icon exports are a separate release task.
+
 EWRIX is a cross-platform media streaming client for connecting to a Jellyfin server and watching your personal movie and series library on iOS and Android. EWRIX is built on the Streamyfin open-source project.
 
 ## Product direction
