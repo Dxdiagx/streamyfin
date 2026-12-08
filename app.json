@@ -152,7 +152,7 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#010101",
+          "backgroundColor": "#101014",
           "image": "./assets/images/icon-ios-plain.png",
           "imageWidth": 100
         }
@@ -161,7 +161,7 @@
         "expo-notifications",
         {
           "icon": "./assets/images/notification.png",
-          "color": "#9333EA"
+          "color": "#8B5CF6"
         }
       ],
       "expo-web-browser",
