@@ -1,5 +1,7 @@
 # EWRIX
 
+![EWRIX brand](assets/branding/ewrix-wordmark.svg)
+
 **Your cinema. Your cloud.**
 
 EWRIX is a cross-platform media streaming client for connecting to a Jellyfin server and watching your personal movie and series library on iOS and Android. EWRIX is built on the Streamyfin open-source project.
